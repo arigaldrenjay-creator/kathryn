@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Love Card</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  width: 300px;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+.heart {
+  font-size: 50px;
+  animation: pulse 1s infinite;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff4d6d;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+</style>
+</head>
+<body>
+<img src="pictures/pic1.jpg"alt="Image" style="width: 500px; height: 500px;padding: 50px;margin: 50px;border: 4px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);">
+<div class="card">
+  <div class="heart">❤️</div>
+  <h1 style="font-size:25px;color:red;">welcome "kathryn Joy Gerona Alvarez"</h1>
+  <p>I’d really appreciate it if you could take a look at what I’ve made.</p>
+  <button onclick="alert('Kabalo ka? Sa kadugay nato’g istorya, mas nakaila ko nimo ug mas ganahan pa gyud ko nimo. Wala ko nagdali, pero seryoso ko sa akong intensyon. Hinaot nga maabot ang adlaw nga ako na ang unang tawo nga gusto nimong estoryahon kada buntag ug ang katapusan nimong mahinumduman matag gabii. ❤️ in english ❤️')">Tap Me</button>
+</div>
+<img src="pictures/aj3.jpg"alt="Image" style="width: 500px; height: 500px;padding: 50px;margin: 50px;border: 4px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);">
+</body>
+
+</html>
